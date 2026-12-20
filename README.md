@@ -30,7 +30,7 @@ Every page is published in **English** (root), **Português do Brasil** (`/pt-br
 | Path | Purpose |
 | --- | --- |
 | `index.html`, `pt-br/index.html`, `es/index.html` | Support and overview pages: features, Free vs. Premium comparison, getting started guide, FAQ, and support contact |
-| `privacy.html`, `pt-br/privacy.html`, `es/privacy.html` | Privacy Policy covering local storage, optional microphone/camera/motion permissions, Together invitations, Apple/Google billing, deletion, children’s privacy, and GDPR/UK GDPR/Swiss FADP controller rights |
+| `privacy.html`, `pt-br/privacy.html`, `es/privacy.html` | Privacy Policy covering local storage, optional microphone/camera/motion permissions, Together invitations, Apple/Google billing, deletion, children’s privacy, and GDPR/UK GDPR/Swiss FADP rights |
 | `terms.html`, `pt-br/terms.html`, `es/terms.html` | Terms of Use covering app license, free features, one-time Wickhush Premium purchase (US $4.99, no subscription), Together gatherings, display/timer safety, Apple/Google store terms, governing law, and EU/EEA/UK/Swiss consumer rights |
 | `impressum.html`, `pt-br/impressum.html`, `es/impressum.html` | Legal notice / Impressum (provider details, contact email and phone, GitHub Pages hosting, consumer dispute resolution; root `impressum.html` also includes the German `§ 5 DDG` notice at `#de`) |
 | `site.css` | Single shared stylesheet for all 12 pages using system serif/sans font stacks (zero remote fonts) and responsive dark candlelit styling |
@@ -83,8 +83,9 @@ Before publishing changes:
 
 1. Verify all 12 HTML pages are well-formed and every relative internal link and image resolves.
 2. Confirm no external font or tracker references exist (`fonts.googleapis`, `fonts.gstatic`, analytics scripts).
-3. Keep `wickhush-support/` in `branicio/wickhush` byte-for-byte identical to `branicio/wickhush-support`.
-4. After pushing to `branicio/wickhush-support`, wait for GitHub Pages to deploy and verify HTTP 200 on all 12 live URLs.
+3. Confirm the developer’s name, postal address, telephone number, and any provider-name reference appear **only** on the `impressum.html` pages — never on `index.html`, `privacy.html`, `terms.html`, or page footers.
+4. Keep `wickhush-support/` in `branicio/wickhush` byte-for-byte identical to `branicio/wickhush-support`.
+5. After pushing to `branicio/wickhush-support`, wait for GitHub Pages to deploy and verify HTTP 200 on all 12 live URLs.
 
 ---
 
