@@ -51,7 +51,7 @@ Every page is published in **English** (root), **Português do Brasil** (`/pt-br
 
 ## Legal and EU compliance
 
-- **Privacy Policy (`privacy.html`):** Accurately reflects the shipping iOS (`PrivacyInfo.xcprivacy`: no tracking, no collected data types, UserDefaults `CA92.1`) and Android (no camera or advertising ID permissions; system camera intent for QR capture; Play Billing) builds. Names the GDPR data controller by reference to `impressum.html` (keeping the street address and telephone number solely in the Impressum).
+- **Privacy Policy (`privacy.html`):** Accurately reflects the shipping iOS (`PrivacyInfo.xcprivacy`: no tracking, no collected data types, UserDefaults `CA92.1`) and Android (no camera or advertising ID permissions; system camera intent for QR capture; Play Billing) builds, and covers GDPR, UK GDPR, and Swiss FADP rights for email and GitHub Pages hosting without naming or referencing a provider (provider name, postal address, and telephone number appear solely in `impressum.html`).
 - **Terms of Use (`terms.html`):** Tailored to Wickhush’s one-time non-consumable purchase (`com.branicio.wickhush.lifetime`, US $4.99, no subscription), includes Apple’s standard EULA and Google Play Terms of Service links, and includes mandatory protections for consumers residing in the EU, EEA, UK, and Switzerland.
 - **Impressum (`impressum.html`):** Lists provider identity, postal address, email, telephone, GitHub Pages hosting, and consumer dispute resolution notice, plus the German `Angaben gemäß § 5 DDG` section on the root Impressum page (`#de`).
 - Whenever legal text changes, update the effective-date line in all three languages on the affected legal pages.
