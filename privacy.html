@@ -3,22 +3,30 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="How Wickhush handles data on iPhone, iPad and Android.">
+  <meta name="description" content="Wickhush collects no data: no accounts, no ads, no analytics, no tracking, and no developer server. Full Privacy Policy for iPhone, iPad and Android.">
   <meta name="theme-color" content="#000000">
-  <title>Privacy policy | Wickhush</title>
+  <title>Privacy Policy — Wickhush</title>
+  <link rel="canonical" href="https://branicio.github.io/wickhush-support/privacy.html">
+  <link rel="icon" href="app-icon.png" type="image/png">
   <link rel="stylesheet" href="site.css">
-  <link rel="alternate" hreflang="en" href="privacy.html">
-  <link rel="alternate" hreflang="pt-BR" href="pt-br/privacy.html">
-  <link rel="alternate" hreflang="es" href="es/privacy.html">
+  <link rel="alternate" hreflang="en" href="https://branicio.github.io/wickhush-support/privacy.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://branicio.github.io/wickhush-support/pt-br/privacy.html">
+  <link rel="alternate" hreflang="es" href="https://branicio.github.io/wickhush-support/es/privacy.html">
+  <link rel="alternate" hreflang="x-default" href="https://branicio.github.io/wickhush-support/privacy.html">
 </head>
 <body>
   <a class="skip" href="#content">Skip to content</a>
   <header class="site-header">
     <div class="wrap">
-      <a class="brand" href="index.html"><span class="flame-mark" aria-hidden="true"></span>Wickhush</a>
+      <a class="brand" href="index.html">
+        <img src="app-icon.png" width="32" height="32" alt="">
+        <span>Wickhush</span>
+      </a>
       <nav class="nav" aria-label="Main navigation">
         <a href="index.html">Support</a>
         <a href="privacy.html" aria-current="page">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="impressum.html">Legal notice</a>
       </nav>
       <nav class="languages" aria-label="Language">
         <a href="privacy.html" hreflang="en" lang="en" aria-label="English" aria-current="true">EN</a>
@@ -27,44 +35,110 @@
       </nav>
     </div>
   </header>
+
   <main id="content" class="wrap policy" tabindex="-1">
     <header class="policy-header">
-      <h1>Privacy policy</h1>
-      <p>How Wickhush handles data on iPhone, iPad and Android.</p>
+      <h1>Privacy Policy</h1>
+      <p class="policy-sub">How Wickhush handles data on iPhone, iPad, and Android.</p>
+      <p class="effective">Effective December 20, 2026 · supersedes the version of December 19, 2026</p>
     </header>
+
+    <div class="callout">
+      <p><strong>Wickhush collects no data.</strong> The app has no accounts, no advertising, no analytics, no tracking, and no developer-operated server. Candle settings stay on your device, and microphone blow detection and QR code decoding run entirely locally.</p>
+    </div>
+
     <section>
-      <h2>App data</h2>
-      <p>Wickhush has no accounts, advertising or analytics. The app stores your preferences on your device, including candle appearance, any memorial dedication you enter, and purchase status where applicable. Your operating system may include app settings in device backups, depending on your backup settings.</p>
+      <h2>What Wickhush collects</h2>
+      <p>Nothing. Wickhush holds no name, no email address, no account, no advertising identifier, and no device fingerprint. It embeds no analytics or crash-reporting SDKs and operates no server of ours. We cannot see who you are, which candles you choose, any memorial dedication you enter, or how often you open the app.</p>
     </section>
+
     <section>
-      <h2>Microphone and QR codes</h2>
-      <p>The optional blow gesture uses the microphone while Wickhush is active, the candle is lit, and the controls are unlocked. It analyzes audio on the device without keeping recordings or sending audio anywhere. If you scan an invitation or choose a QR image, the image is processed on the device. You can change app permissions in your device settings.</p>
+      <h2>What stays on your device</h2>
+      <p>Wickhush stores a small set of preferences in its private storage on your device so the app opens the way you left it:</p>
+      <ul>
+        <li>candle style, preset tint or custom color, flicker, glow, tilt preference, and background;</li>
+        <li>optional ambient sound choice and volume, plus screen brightness preference;</li>
+        <li>an optional birthday number or memorial dedication (up to 36 characters) that you type into the candle editor;</li>
+        <li>your Premium purchase status, where applicable.</li>
+      </ul>
+      <p>These preferences stay on your device and are never sent to us. Depending on your operating system backup settings (such as iCloud Backup on iOS or Android Auto Backup), your device may include app settings in your personal backups.</p>
     </section>
+
+    <section>
+      <h2>Microphone, camera, motion, and QR codes</h2>
+      <ul>
+        <li><strong>Microphone (optional):</strong> The blow-to-extinguish gesture uses your microphone only when you turn the feature on, and only while Wickhush is active in the foreground, the candle is lit, and controls are unlocked. Audio is analyzed in real time on your device without recording, storing, or transmitting sound.</li>
+        <li><strong>Camera and QR images (optional):</strong> On iPhone and iPad, Wickhush requests camera access only if you choose the in-app QR scanner to join a Together gathering; you can instead choose a QR image or paste a link without granting camera access. On Android, Wickhush does not hold camera permission and delegates QR photo capture to the system camera app, or lets you open a QR image or paste a link. QR decoding runs on your device, and images are neither kept nor sent by Wickhush.</li>
+        <li><strong>Motion sensors:</strong> Accelerometer and gravity readings are used solely on your device to orient the flame when you tilt it. They are never saved or transmitted.</li>
+      </ul>
+      <p>You can review or revoke microphone and camera permissions at any time in your device’s Settings.</p>
+    </section>
+
     <section>
       <h2>Together invitations</h2>
-      <p>A link or QR code includes the candle design, start time and optional birthday number. Anyone with the invitation can read these details. Memorial dedications, microphone settings and sound preferences are excluded. You decide whom to share the invitation with and which app to use. On Android, a QR image you choose to share can be written to the app’s temporary cache.</p>
+      <p>A Together invitation link (<code>wickhush://</code>) or QR code contains only the candle design (style, color, flicker, glow, candle count, and background), the scheduled start time, and an optional birthday number. Anyone who receives the link or QR code can read those details.</p>
+      <p>Memorial dedications, microphone settings, ambient sound preferences, and screen brightness are always excluded from invitations. Decoding an invitation works offline. You decide whom to share an invitation with and which app to use; sharing through a third-party app is governed by that app’s privacy policy. On Android, a QR image you choose to share may be written to the app’s temporary cache so the system share sheet can pass it to your chosen app.</p>
     </section>
+
     <section>
       <h2>Purchases</h2>
-      <p>Apple or Google processes the optional one-time Premium purchase through its store. Wickhush uses purchase status to enable or restore Premium. Wickhush does not receive your card number or store password.</p>
+      <p>The optional one-time Wickhush Premium purchase is processed by the store where you installed the app — Apple (App Store, via StoreKit) on iPhone and iPad, or Google (Google Play Billing) on Android. Your payment card, billing details, and store account information are handled solely by Apple or Google and are never shared with us. Wickhush uses purchase status from the store only to unlock or restore Premium. See <a href="https://www.apple.com/legal/privacy/">Apple’s privacy policy</a> and <a href="https://policies.google.com/privacy">Google’s privacy policy</a> for how each store handles purchase data.</p>
     </section>
+
+    <section>
+      <h2>Third-party services</h2>
+      <p>None, beyond the platform services of Apple or Google described above. Wickhush includes no third-party analytics, no advertising networks, and no developer cloud services.</p>
+    </section>
+
     <section>
       <h2>Deleting app data</h2>
-      <p>Clear a memorial dedication from the candle editor. To remove the app’s local data, delete Wickhush from your device. On Android, you can also clear the app’s storage in Settings. Check your device backup settings if you want to remove any backup copies.</p>
+      <p>You can clear a memorial dedication or birthday number directly in the candle editor at any time. To remove all local app data, delete Wickhush from your device. On Android, you can also clear the app’s storage in your device’s Settings. Check your device backup settings if you also want to remove any backup copies.</p>
     </section>
+
     <section>
-      <h2>Website and support</h2>
-      <p>This website does not use cookies, embedded trackers or analytics. A web host may record standard request information, such as IP address. If you email us, we use your email address and the information you provide to respond to your request.</p>
+      <h2>Children’s privacy</h2>
+      <p>Wickhush collects no personal information from anyone, including children under the age of 13. Because the app collects no data, there is no app-collected personal information for a parent or guardian to review or delete.</p>
     </section>
+
     <section>
+      <h2>Your data rights</h2>
+      <p>Privacy laws such as the GDPR, the CCPA, and the LGPD grant you rights over personal data a developer holds about you. The Wickhush app holds none on any server, so there is nothing in the app for us to disclose, correct, export, or erase: deleting the app removes everything it stored locally. For email you send us and for this website, see “Controller and your rights (GDPR)” below.</p>
+    </section>
+
+    <section>
+      <h2 id="controller">Controller and your rights (GDPR)</h2>
+      <p>This section names who is responsible for your data and covers what happens outside the app. The controller under the EU General Data Protection Regulation (GDPR), the UK GDPR and the Swiss Federal Act on Data Protection is:</p>
+      <p>The provider named in our <a href="impressum.html">Legal notice</a> (Impressum)<br>Email: <a href="mailto:braniapps@gmail.com">braniapps@gmail.com</a></p>
+      <ul>
+        <li><strong>Email:</strong> if you write to us, we use your email address and message only to answer you (Art. 6(1)(b) and (f) GDPR) and delete the correspondence once it is no longer needed. Our mailbox is hosted by Google (Gmail).</li>
+        <li><strong>Hosting:</strong> this website is hosted on GitHub Pages (GitHub, Inc., USA). When you open a page, GitHub processes your IP address and technical request data in server logs to deliver and secure the site (Art. 6(1)(f) GDPR); see <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub’s privacy statement</a>. The site sets no cookies, uses no local storage, uses no analytics or tracking, and loads no third-party fonts or scripts.</li>
+        <li><strong>App Store and Google Play:</strong> downloads and purchases are processed by Apple or Google as independent controllers under their own privacy policies.</li>
+        <li><strong>Transfers to the United States:</strong> we are based in the United States, so messages you send us are processed there. GitHub, Apple and Google also process data in the United States and rely on the safeguards set out in their privacy policies, such as the EU–US Data Privacy Framework or standard contractual clauses.</li>
+      </ul>
+      <p>You have the right of access, rectification, erasure, restriction of processing and data portability (Art. 15–20 GDPR). Where processing is based on your consent, you may withdraw it at any time. You may also lodge a complaint with a data-protection supervisory authority, in particular in the country where you live. To exercise your rights, email <a href="mailto:braniapps@gmail.com">braniapps@gmail.com</a>.</p>
+      <p><strong>Right to object:</strong> where we process data on the basis of legitimate interests (Art. 6(1)(f) GDPR), you may object to that processing at any time on grounds relating to your particular situation (Art. 21 GDPR).</p>
+    </section>
+
+    <section>
+      <h2>Changes to this policy</h2>
+      <p>If Wickhush ever changes in a way that affects privacy, this page will be updated first and the effective date above revised. Because the app does not collect your contact information, this page is the single place to check.</p>
+    </section>
+
+    <div class="policy-contact">
       <h2>Privacy questions</h2>
-      <p><a href="mailto:braniapps@gmail.com?subject=Wickhush">braniapps@gmail.com</a></p>
-    </section>
+      <p>Questions about privacy or your data rights are welcome at <a href="mailto:braniapps@gmail.com?subject=Wickhush%20Privacy">braniapps@gmail.com</a>.</p>
+    </div>
   </main>
+
   <footer class="site-footer">
     <div class="wrap">
-      <p>Wickhush</p>
-      <a href="index.html">Support</a>
+      <p>Wickhush · iPhone, iPad &amp; Android</p>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="index.html">Support</a>
+        <a href="privacy.html" aria-current="page">Privacy Policy</a>
+        <a href="terms.html">Terms of Use</a>
+        <a href="impressum.html">Legal notice</a>
+      </nav>
     </div>
   </footer>
 </body>
