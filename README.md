@@ -33,8 +33,8 @@ Every page is published in **eight languages**: **English** (root), **Português
 
 | Path | Purpose |
 | --- | --- |
-| `index.html`, `<locale>/index.html` | Support and overview pages: features, Free vs. Premium comparison, getting started guide, 10-item FAQ (listing all 8 supported languages), and support contact |
-| `privacy.html`, `<locale>/privacy.html` | Privacy Policy covering local storage, optional microphone/camera/motion permissions, Together invitations, Apple/Google billing, deletion, children’s privacy, and GDPR/UK GDPR/Swiss FADP rights |
+| `index.html`, `<locale>/index.html` | Support and overview pages: features, Free vs. Premium comparison, getting started guide, 11-item FAQ (listing all 8 supported languages), and support contact |
+| `privacy.html`, `<locale>/privacy.html` | Privacy Policy covering local storage, optional microphone/camera/motion permissions, Together invitations, Apple/Google billing, store rating prompts and app sharing, deletion, children’s privacy, and GDPR/UK GDPR/Swiss FADP rights |
 | `terms.html`, `<locale>/terms.html` | Terms of Use covering app license, free features, one-time Wickhush Premium purchase (US $4.99, no subscription), Together gatherings, display/timer safety, Apple/Google store terms, governing law, and EU/EEA/UK/Swiss consumer rights |
 | `impressum.html`, `<locale>/impressum.html` | Legal notice / Impressum (provider details, contact email and phone, GitHub Pages hosting, consumer dispute resolution; root `impressum.html#de` and `de/impressum.html` contain the full German `§ 5 DDG` notice) |
 | `site.css` | Single shared stylesheet for all 32 pages using system serif/sans font stacks (zero remote fonts) and responsive dark candlelit styling with a dedicated 8-language pill bar |
@@ -55,7 +55,7 @@ Every page is published in **eight languages**: **English** (root), **Português
 
 ## Legal and EU compliance
 
-- **Privacy Policy (`privacy.html`):** Accurately reflects the shipping iOS (`PrivacyInfo.xcprivacy`: no tracking, no collected data types, UserDefaults `CA92.1`) and Android (no camera or advertising ID permissions; system camera intent for QR capture; Play Billing) builds, and covers GDPR, UK GDPR, and Swiss FADP rights for email and GitHub Pages hosting without naming or referencing a provider (provider name, postal address, and telephone number appear solely in `impressum.html`).
+- **Privacy Policy (`privacy.html`):** Accurately reflects the shipping iOS (`PrivacyInfo.xcprivacy`: no tracking, no collected data types, UserDefaults `CA92.1`; launch count and rating-request dates stored locally) and Android (no camera or advertising ID permissions; system camera intent for QR capture; Play Billing; Play In-App Review) builds, and covers GDPR, UK GDPR, and Swiss FADP rights for email and GitHub Pages hosting without naming or referencing a provider (provider name, postal address, and telephone number appear solely in `impressum.html`).
 - **Terms of Use (`terms.html`):** Tailored to Wickhush’s one-time non-consumable purchase (`com.branicio.wickhush.lifetime`, US $4.99, no subscription), includes Apple’s standard EULA and Google Play Terms of Service links, and includes mandatory protections for consumers residing in the EU, EEA, UK, and Switzerland.
 - **Impressum (`impressum.html`):** Lists provider identity, postal address, email, telephone, GitHub Pages hosting, and consumer dispute resolution notice, plus the full German `Angaben gemäß § 5 DDG` notice at `de/impressum.html` and `impressum.html#de`.
 - Whenever legal text changes, update the effective-date line in all eight languages on the affected legal pages.
